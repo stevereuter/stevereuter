@@ -8,13 +8,13 @@ Hi, I'm Steve, an application developer with a passion for my first computer, th
 With AI coding sucking the creative passion out of everyday development, I created **Steviesaurus Dev** as a way to reconnect with writing code that's fun. Click the banner above to checkout my itch.io Creator page.
 
 My main focus at this time is Commodore 64 BASIC games. I like working in the strict confines and pushing it to the limit.
-I have some web based games that I started a long time ago and want to complete too.
-After that, I plan on pushing the limits of the C64 a little more by workin in C or Assembly.
+I have some web based games that I started a long time ago that want to complete too, but eventually also port them to the C64.
+I've started learning 6502 Assembly too, but not for developing games but developing tools to help make BASIC more usable for game development.
 
 - 🐍 The Munching Millipede is a C64 BASIC snake like game, with a web based demo
 - 🐮 Methane Mayhem is a C64 BASIC puzzle game using all 8 sprites with 28 different frames for animations
 - 👾 UFO Intercept, a space invaders inspired JavaScript shooter, has the base gameplay down, and will get enemy bosses next
-- 🚀 UFO Intercept story as Tactical Stand, a JavaScript BAttleship game, was recently pulled from my archives, more to come soon
+- 🚀 Tactical Stand, a JavaScript Battleship game, was recently pulled from my archives, I'm making this a follow up to UFO Intercept
 - 📇 I have contributed to the [VS64 extension](https://github.com/rolandshacks/vs64) with my variable alias system
 - 🌱 My newest project is going to by a custom BASIC AOT interpreter for the C64 written in 6502 Assembly
 
